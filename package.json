@@ -1,0 +1,27 @@
+{
+  "name": "festforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FestForge – College Fest Management Portal (React + Tailwind + Express + SQLite)",
+  "main": "electron/main.js",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build:prod": "npm ci --prefix server --omit=dev --omit=optional && npm ci --prefix client && npm run build --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "app": "npm run build && node electron/launch.js",
+    "app:fast": "node electron/launch.js",
+    "dist:win": "npm run build && electron-builder --win --config electron-builder.yml",
+    "test": "npm test --prefix server && npm test --prefix client",
+    "seed:reset": "npm run seed:reset --prefix server"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}

@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: festforge
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "4000"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ORGANISER_CODE
+        value: FESTFORGE-ORG
+      - key: DB_FILE
+        value: /tmp/festforge.db
+      - key: SEED
+        value: "true"
+    # To keep registrations/events across redeploys on a paid Render plan, attach a disk at /var/data and set DB_FILE=/var/data/festforge.db

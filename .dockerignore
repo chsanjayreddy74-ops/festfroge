@@ -1,0 +1,9 @@
+node_modules/
+**/node_modules/
+client/dist/
+release/
+build/
+original-upload/
+server/data/*.db*
+server/.env
+.git/
