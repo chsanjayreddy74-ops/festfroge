@@ -1,0 +1,26 @@
+{
+  "name": "festforge-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FestForge – college fest management API (Express + SQLite + JWT)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seed-cli.js",
+    "seed:reset": "node src/seed-cli.js --reset",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.7.0"
+  }
+}

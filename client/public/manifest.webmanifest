@@ -1,0 +1,32 @@
+{
+  "name": "FestForge – TechnoVaganza 2026",
+  "short_name": "FestForge",
+  "description": "College Fest Management Portal — browse events, register solo or in teams, view schedules, digital entry passes, and live results.",
+  "start_url": "/events",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020617",
+  "theme_color": "#7c3aed",
+  "categories": ["education", "events", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
